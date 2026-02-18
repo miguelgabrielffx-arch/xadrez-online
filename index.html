@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Xadrez Online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background-color: #0f0f0f;
+      color: white;
+      font-family: monospace;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .loading {
+      font-size: 18px;
+      white-space: pre-line;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .heart {
+      font-size: 28px;
+      margin-top: 20px;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<div id="loading" class="loading">
+🎮 Carregando jogo...
+
+█░░░░░░░░ 10%
+███░░░░░░ 30%
+██████░░░ 70%
+█████████ 100%
+
+Erro detectado...
+</div>
+
+<div id="declaracao" class="hidden">
+
+<p>O verdadeiro jogo que eu tô jogando é tentar conquistar você todos os dias 🤍</p>
+
+<p>Se você entrou aqui achando que era um jogo…<br>
+Parabéns.<br>
+Você acabou de desbloquear o meu coração.</p>
+
+<p>Eu sei que isso pode parecer do nada, mas eu precisava falar.</p>
+
+<p>Eu amo você. Amo seu sorriso, amo sua risada, amo seus olhinhos…<br>
+Eu literalmente amo tudo em você.</p>
+
+<p>Eu admito que tô perdidamente apaixonado por você.</p>
+
+<p>O que eu não encontrei em dois anos,<br>
+você me ofereceu em poucos dias.</p>
+
+<p>E por mim isso não acaba.</p>
+
+<p>Eu sei que nem sempre vai ser perfeito,<br>
+mas sempre que algo der errado eu prefiro consertar 100 vezes do que te perder uma única vez.</p>
+
+<p>Eu não te quero só hoje.<br>
+Nem só amanhã.<br>
+Eu te quero pro meu futuro.</p>
+
+<p>Eu sei que não sou perfeito…<br>
+mas por você eu me esforço pra ser melhor todos os dias.</p>
+
+<p>Não vejo a hora de te ver, te encher de beijinho, te abraçar forte e ficar olhando pra você pensando como eu tive tanta sorte.</p>
+
+<p>Eu te amo, minha princesa.<br>
+E pode ter certeza que eu nunca vou deixar de demonstrar isso.</p>
+
+<p>Se esse fosse realmente um jogo,<br>
+a única coisa que eu ia querer ganhar…<br>
+é você 🤍</p>
+
+<div class="heart">❤️</div>
+
+</div>
+
+<script>
+setTimeout(function(){
+  document.getElementById("loading").style.display = "none";
+  document.getElementById("declaracao").classList.remove("hidden");
+}, 4000);
+</script>
+
+</body>
+  </html>
